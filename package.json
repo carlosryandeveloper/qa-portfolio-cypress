@@ -1,0 +1,25 @@
+{
+  "name": "qa-portfolio-cypress",
+  "version": "1.0.0",
+  "description": "Portfólio de QA: casos no TestRail + automação E2E com Cypress (Kitchen Sink) + CI no GitHub Actions.",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/carlosryandeveloper/qa-portfolio-cypress.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/carlosryandeveloper/qa-portfolio-cypress/issues"
+  },
+  "homepage": "https://github.com/carlosryandeveloper/qa-portfolio-cypress#readme",
+  "devDependencies": {
+    "cypress": "^15.8.1"
+  }
+}
