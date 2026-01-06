@@ -12,7 +12,6 @@ describe("Todo - Kitchen Sink", () => {
     cy.get(".new-todo").type("Item A{enter}");
     cy.get(".new-todo").type("Item B{enter}");
 
-    // marca Item A como concluído
     cy.contains("Item A").parent().find(".toggle").click();
 
     cy.contains("Active").click();
